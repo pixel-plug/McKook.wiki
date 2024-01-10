@@ -16,6 +16,11 @@
 2. 根据MC中一些事件转播到Kook中 (如成就解锁,加入,退出游戏等)
 ......
 
+## 快速开始
+
+1. [安装插件](https://github.com/meteorOSS/McKook/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
+2. [现在可以做什么](https://github.com/meteorOSS/McKook/wiki/%E7%8E%B0%E5%9C%A8%E5%8F%AF%E4%BB%A5%E5%B9%B2%E4%BB%80%E4%B9%88)
+
 ## 待办清单
 
 * 卡片消息自定义 ✔
@@ -25,10 +30,6 @@
 
 有任何想法欢迎提交到 Issues 中
 
-## 快速开始
-
-1. [安装插件](https://github.com/meteorOSS/McKook/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-2. [现在可以做什么](https://github.com/meteorOSS/McKook/wiki/%E7%8E%B0%E5%9C%A8%E5%8F%AF%E4%BB%A5%E5%B9%B2%E4%BB%80%E4%B9%88)
 
 ## 捐赠
 
