@@ -34,6 +34,7 @@
 ## 捐赠
 
 如果你认可我的工作，可以请我喝一杯可乐
+
 这是我的爱发电 [https://afdian.net/a/zshzsh](https://afdian.net/a/zshzsh)
 
 
