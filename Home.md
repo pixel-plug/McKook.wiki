@@ -1,11 +1,16 @@
-## McKook
-
-### 链接Kook和Spigot的桥梁
+## **McKook** 链接Kook和Spigot的桥梁
 
 这个项目正在进行中，当前尚不完善; 你可以关注 [releases](https://github.com/meteorOSS/McKook/releases) 页获取最新的进展
 
 如果使用时遇到无法解决的问题，请先查看是否为最新版本;
 如果还不能解决问题，你可以在 Issues 页提交你的问题或加群 653440235 反馈
+
+## 简介
+1. Minecraft与Kook之间的聊天同步
+2. 根据MC中一些事件转播到Kook中 (如成就解锁,加入,退出游戏等)
+3. 高度的自定义
+
+
 
 
 
